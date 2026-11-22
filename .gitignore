@@ -1,0 +1,18 @@
+# Ortam Değişkenleri
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Sanal Ortam
+venv/
+.venv/
+env/
+
+# Veri Dosyaları (isteğe bağlı, ham ve analiz sonuçları)
+# ham_veriler.csv
+# analiz_edilmis_veriler.csv
